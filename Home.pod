@@ -1,0 +1,11 @@
+Welcome to the Knowledgebase wiki!
+
+If teachers need not create content and only grade on existing content / assignments, we can use the Moodle Groups features to assign non-editing teachers and their respective students in a single group in a course and create many such groups.
+
+Moodle’s default non-editing teacher role allows access to all groups. For our requirements, we can prevent that by disabling that capability for non-editing teacher.
+
+This will enable to assign non-editing teachers in Moodle to specific groups and only allow them to see/grade the students in which they are a member. This is demonstrated below.
+
+Please note that the course and the content will need to be created by either an editing teacher / admin.
+
+In Course "Course 1- Assignment 1" we have students: student1, student2, student3, student4 etc and teachers: NEteacher1, NEteacher2, NEteacher3,etc. We have Course groups: Group A (containing student1, NEteacher1), Group B (containing student2, NEteacher2), Group C  (containing student3,student4, NEteacher3).
